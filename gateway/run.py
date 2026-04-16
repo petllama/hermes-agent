@@ -3864,7 +3864,7 @@ class GatewayRunner:
                         f"📬 No home channel is set for {platform_name.title()}. "
                         f"A home channel is where Hermes delivers cron job results "
                         f"and cross-platform messages.\n\n"
-                        f"Type /sethome to make this chat your home channel, "
+                        f"Type /set-home to make this chat your home channel, "
                         f"or ignore to skip."
                     )
         
